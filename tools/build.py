@@ -66,23 +66,23 @@ LINKS = [("portfolio", "Portfolio", "https://lukpras.dpdns.org"),
          ("linkedin", "LinkedIn", "https://linkedin.com/in/luki-prasetyo"),
          ("tableau", "Tableau", "https://public.tableau.com/app/profile/lukiprasetyo"),
          ("email", "Email", "mailto:lukiprasetyo3@gmail.com")]
-# file, logo or initials, two lines of name, issuer, years valid, proof; current ones first (checked 24 Dec 2026)
+# file, logo or initials, two lines of name, issuer, proof
 CERTS = [
-    ("tableau", "tableau", ("Tableau Desktop", "Specialist"), "Tableau, 2023",
+    ("tableau", "tableau", ("Tableau Desktop", "Specialist"), "Tableau",
      "https://www.credly.com/badges/ade0867e-ac74-4e2a-bc12-fae2fdf9a0cb/public_url"),
-    ("cdmp", "CDMP", ("Data Management", "Fundamentals"), "DAMA, 2024–2027",
+    ("cdmp", "CDMP", ("Data Management", "Fundamentals"), "DAMA",
      "https://badgr.com/public/assertions/ZpRNTpARQqWa0tSWU443Eg"),
-    ("cognos", "ibm", ("Cognos Analytics", "v12 Analyst"), "IBM, 2025",
+    ("cognos", "ibm", ("Cognos Analytics", "v12 Analyst"), "IBM",
      "https://www.credly.com/badges/e0a39caf-2bea-42cc-a7f1-6f5068748feb/public_url"),
-    ("ibm", "ibm", ("IBM Data", "Science"), "Coursera, 2024",
+    ("ibm", "ibm", ("IBM Data", "Science"), "Coursera",
      "https://www.coursera.org/account/accomplishments/specialization/CECFL98DZ763"),
-    ("google", "google", ("Google Data", "Analytics"), "Coursera, 2022",
+    ("google", "google", ("Google Data", "Analytics"), "Coursera",
      "https://www.coursera.org/account/accomplishments/specialization/NCLZVLNVDGFR"),
-    ("powerbi", "microsoft", ("Power BI Data", "Analyst Associate"), "Microsoft, 2023–2024",
+    ("powerbi", "microsoft", ("Power BI Data", "Analyst Associate"), "Microsoft",
      "https://www.credly.com/badges/a6b3afc4-4c64-444a-be81-0d4c8b33293f/public_url"),
-    ("tensorflow", "tensorflow", ("TensorFlow", "Developer"), "TensorFlow, 2023–2026",
+    ("tensorflow", "tensorflow", ("TensorFlow", "Developer"), "TensorFlow",
      "https://www.credential.net/4c5a5706-a967-4270-a172-b19a38f4de5c"),
-    ("ml", "ML", ("Machine Learning", "Developer"), "Dicoding, 2022–2025",
+    ("ml", "ML", ("Machine Learning", "Developer"), "Dicoding",
      "https://www.dicoding.com/certificates/QLZ924D0DX5D"),
 ]
 # Logo colours that would disappear on that theme's ground.
